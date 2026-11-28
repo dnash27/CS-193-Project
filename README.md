@@ -26,11 +26,12 @@ It uses a Java Swing GUI to ask the user what time they would like to restart th
 4. Allow the usage of Powershell as Adminastrator
 5. you have now set up a scheduled task that restarts your laptop at a given time everyday.
 
-*Uninstalling: press the uninstall button on the Java GUI and allow it to run as administrator
+* Uninstalling: press the uninstall button on the Java GUI and allow it to run as administrator
 
 * Starting Minecraft Server at startup
 1. Install a Minecraft server from https://fabricmc.net/use/server/ and put it on your root directory (C:)
 2. run the MCTaskInstall.java file from the terminal
+3. press install to install the task
 3. you now have a task that runs at login that starts the server
 
 ## Usage

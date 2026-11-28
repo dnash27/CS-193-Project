@@ -1,6 +1,8 @@
+$startScript = Join-Path $PSScriptRoot "start-minecraft.ps1"
+
 $action = New-ScheduledTaskAction `
     -Execute "powershell.exe" `
-    -Argument "-NoProfile -ExecutionPolicy Bypass -File `"C:\ServerMaintenance\Scripts\start-minecraft.ps1`""
+    -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$startScript`""
 
 $trigger = New-ScheduledTaskTrigger -AtLogOn
 
