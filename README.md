@@ -9,7 +9,7 @@ I want to be able to host a home lab server on my personal computer that can do 
 ## How It Works
 
 It uses a Java Swing GUI to ask the user what time they would like to restart their computer daily. It then writes to a Microsoft powershell file (.ps1) that creates a Windows Task Scheduler task. The task then restarts the computer at the desired time.
-![System diagram](docs/diagram.png)
+![System diagram](Flowchart.png)
 
 ## Tech Stack
 
@@ -43,6 +43,8 @@ It uses a Java Swing GUI to ask the user what time they would like to restart th
 3. scroll down and look for Scheduled Server Restart
 4. from there you can run it now or delete it
 
+* Video Walkthrough: [YouTube Video](https://youtu.be/FMLefgBSFSI)
+
 ## Roadmap
 - [x] Add a GUI to help the user Install the tasks
 - [x] Add scripts to Run the minecraft server at StartUp
@@ -50,4 +52,4 @@ It uses a Java Swing GUI to ask the user what time they would like to restart th
 
 ## Author
 
-Derek Nash, [link text]([https://url.com](https://github.com/dnash27))
+Derek Nash, [GitHub]([(https://github.com/dnash27))
